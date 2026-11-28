@@ -46,4 +46,5 @@ Quadros extraídos do MP4 em **1 s, 5 s, 9 s, 10 s e 14,9 s** foram inspecionado
 - A autenticação do GitHub CLI e o acesso ao keyring do ambiente Codex também apresentaram falhas. O GitHub CLI foi autenticado e configurado no terminal local, onde o push normal foi concluído.
 - Os quatro commits foram publicados com sucesso em `feature/estrutura-documentacao-validacao`: `cefc09d`, `1a5bdc3`, `12e11b2` e `2ad9e8c`.
 - O [Pull Request #1](https://github.com/budokkan/projeto-tetraedro-3d/pull/1) foi revisado e integrado à `main` no merge commit `53b34adb51d9066a490d8fe58edd761055f2a6a6`.
-- A tag `v1.0.0` e a GitHub Release correspondente estão em preparação; a publicação e os anexos ainda precisam ser confirmados.
+- A [Release v1.0.0 — Tetraedro 3D — Zelda Edition](https://github.com/budokkan/projeto-tetraedro-3d/releases/tag/v1.0.0) foi publicada como versão estável e `latest`, sem ser rascunho ou pré-lançamento. Os anexos `tetraedro_zelda.py` e `tetraedro_zelda.mp4` foram confirmados no GitHub.
+- Pendências de publicação: nenhuma. A revisão e integração do PR #1 e a publicação da Release foram concluídas.
