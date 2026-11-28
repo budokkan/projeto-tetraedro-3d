@@ -4,6 +4,7 @@
 ![NumPy](https://img.shields.io/badge/NumPy-vetores-013243?logo=numpy)
 ![Pillow](https://img.shields.io/badge/Pillow-renderização-8CAAE6)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-vídeo-007808?logo=ffmpeg&logoColor=white)
+[![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-brightgreen)](https://github.com/budokkan/projeto-tetraedro-3d/releases/tag/v1.0.0)
 
 Projeto acadêmico da disciplina **Computação Gráfica e Animação**, do curso de Engenharia de Software da Universidade do Distrito Federal (UnDF). O programa constrói, ilumina e anima um tetraedro em Python e exporta um vídeo MP4.
 
