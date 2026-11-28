@@ -41,5 +41,9 @@ Quadros extraídos do MP4 em **1 s, 5 s, 9 s, 10 s e 14,9 s** foram inspecionado
 
 ## Pendências
 
-- O diretório `.git` fornecido no ambiente estava vazio, portanto não havia histórico Git local para continuar.
-- A tentativa de criar `feature/estrutura-documentacao-validacao` no repositório remoto respondeu `403 Resource not accessible by integration`. A conexão GitHub disponível não tem permissão de escrita; nenhum commit ou PR remoto foi criado e a branch `main` não foi alterada.
+- O diretório `.git` estava inicialmente vazio, sem histórico local. O repositório foi inicializado e o histórico remoto de `main` foi buscado antes da criação da branch, preservando o commit original.
+- A integração GitHub do ambiente respondeu `403 Resource not accessible by integration`. A publicação foi concluída pelo Git no terminal local, sem alterar `main`.
+- A autenticação do GitHub CLI e o acesso ao keyring do ambiente Codex também apresentaram falhas. O GitHub CLI foi autenticado e configurado no terminal local, onde o push normal foi concluído.
+- Os quatro commits foram publicados com sucesso em `feature/estrutura-documentacao-validacao`: `cefc09d`, `1a5bdc3`, `12e11b2` e `2ad9e8c`.
+- O [Pull Request #1](https://github.com/budokkan/projeto-tetraedro-3d/pull/1) está aberto para a branch `main`.
+- Resta a revisão final do Pull Request e a integração à `main` após a aprovação.
